@@ -11,7 +11,6 @@ keep_vars = true
 # - 每小时：合并执行其他定时任务（每月1号数据清理、每月8号清理旧表、每天12点服务器到期检测）
 # - 注意同步修改deploy和index.js scheduled函数里面的值
 [triggers]
-crons = ["*/1 * * * *", "0 * * * *"]
 
 [assets]
 directory = "./dist"
